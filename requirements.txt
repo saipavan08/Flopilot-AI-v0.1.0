@@ -1,0 +1,10 @@
+# Core AI & API
+openai>=1.30.0
+
+# Web UI
+streamlit>=1.28.0
+
+# Utilities
+python-dateutil>=2.8.2
+requests>=2.31.0
+python-dotenv>=1.0.0
